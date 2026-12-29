@@ -116,8 +116,8 @@ describe('i18n', () => {
     expect(differ).toEqual([]);
   });
 
-  it('Russian translates every text (only symbols and route templates may stay the same)', () => {
-    const same = Object.keys(en).filter((k) => en[k as keyof typeof en] === ru[k as keyof typeof en]);
+  it('Russian translates every text (only symbols, route templates and the English About page may stay the same)', () => {
+    const same = Object.keys(en).filter((k) => en[k as keyof typeof en] === ru[k as keyof typeof en] && !k.startsWith('about.'));
     expect(same.sort()).toEqual(['listing.title', 'removal.undefined']);
     expect(Object.values(ru).filter((v) => v.trim() === '')).toEqual([]);
   });

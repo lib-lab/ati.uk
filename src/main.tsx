@@ -9,6 +9,10 @@ import { applyTheme, initialTheme } from './ui/theme';
 import './ui/tokens.css';
 import './ui/styles.css';
 
+// /about is the address to share, but the app routes by hash: move the plain path to #/about.
+// Cloudflare Pages serves index.html for unknown paths (there is no top-level 404.html).
+if (/^\/about\/?$/.test(window.location.pathname)) window.history.replaceState(null, '', '/#/about');
+
 applyTheme(initialTheme()); // before the first render: no flash of the other theme
 applyLanguage(initialLanguage());
 startEmailDelivery(store, adapters.email);

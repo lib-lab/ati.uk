@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-> Prototype: https://ati-uk.pages.dev · tester guide (in Russian): https://ati-uk.pages.dev/guide (the only document available publicly)
+> Prototype: https://ati-uk.pages.dev · about the prototype, one screen in English: https://ati-uk.pages.dev/about · tester guide (in Russian): https://ati-uk.pages.dev/guide (the only document available publicly)
 >
 > Overview for people who check user journeys and UX, no development background needed: [docs/OVERVIEW.md](docs/OVERVIEW.md).
 
@@ -75,6 +75,7 @@ The ten scenarios of the ROADMAP. All of them pass by the steps below on a clean
 Numbers in the steps are for a clean seed (the "Reset data" button).
 
 - Switching between companies ("log in as"), keeping the state across reloads, resetting the data.
+- **About page for first-time visitors.** The "About" link at the end of the top menu, or https://ati-uk.pages.dev/about (the address turns into `/#/about`). One screen in English in both interface languages: the question the prototype tests, how it was built, three steps to try it, and a link to the tester guide at the bottom.
 - **A carrier finds cargo and opens the contact.** Log in as Danube Haulage (carrier, 3 free contacts, €25) → Search → Cargo tab → filter From = Warsaw → open a listing. The score, the "Verified" mark or a flag and the number of reviews are shown next to the button. Clicking the score unfolds the components. The first 3 openings are free, the fourth charges €5 from the balance. A repeat contact with this company is free on any of its listings (for companies Danube already worked with in the seed data, the contact is open at once).
 - **Search with filters.** Search → filters: from and to with a radius in km (From = Warsaw, ± 150 adds cargo from Łódź), a date or a date range, weight and volume "from — to", body type, loading method, minimum rating, "Only with reviews (3+)", "Only without red flags" (removes Ghost Lines). The minimum rating does not cut off newcomers without a rating: at a minimum of 90, Euro Cargo Partners and QuickRate Logistics, for example, stay in the results with the "New member" mark; "Only with reviews" removes them. Sorting: by loading date, rate per km, rating, freshness; priority listings always come first. When nothing is found, an empty state with a hint.
 - **Posting a listing.** Log in as Silesia Steel → "Post a listing". Required fields are marked "*"; an empty submit highlights the fields. A shipper posts only cargo, a carrier only trucks, a forwarder both. The route can be saved as a template and used to start a new form.

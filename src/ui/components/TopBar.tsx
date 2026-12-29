@@ -88,6 +88,7 @@ export function TopBar() {
             </NavLink>
           )}
           <NavLink to="/events">{t('nav.events')}</NavLink>
+          <NavLink to="/about">{t('nav.about')}</NavLink>
         </nav>
         <div className="topbar-account small">
           {actor ? (

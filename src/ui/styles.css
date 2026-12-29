@@ -77,6 +77,13 @@ a.btn:hover { text-decoration: none; }
 
 .page { padding: var(--space-2xl) var(--space-xl); max-width: var(--page-max-width); margin: 0 auto; }
 
+/* About page: running text that fits one screen — two columns on wide screens, one on narrow */
+.about-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 var(--section-gap); margin-top: var(--space-lg); }
+.about-columns h2:first-child { margin-top: 0; }
+.about-footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-lg); padding-top: var(--space-md); border-top: var(--border-width) solid var(--border); }
+.about-footer p { margin: 0; }
+.about-footer p:last-child { margin-left: auto; }
+
 /* ---- repeated blocks: panels, cards, lists, tables, badges, alerts, tabs, empty states ---- */
 .panel { border: var(--border-width) solid var(--border); border-radius: var(--radius-lg); padding: var(--block-padding-y) var(--block-padding-x); min-width: 0; }
 .panel h2:first-child { margin-top: 0; }
@@ -178,6 +185,10 @@ a.btn:hover { text-decoration: none; }
 .contact { display: flex; flex-direction: column; gap: var(--space-md); align-items: flex-start; }
 .contact p { margin: 0; }
 .selectable { user-select: all; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .about-columns { grid-template-columns: minmax(0, 1fr); }
+  .about-columns > div + div h2:first-child { margin-top: var(--section-gap); }
+}
 @media (max-width: 760px) {
   .card-layout { grid-template-columns: minmax(0, 1fr); }
 }

@@ -3,6 +3,7 @@ import { HashRouter, Navigate, Route, Routes, useParams } from 'react-router-dom
 import { InactiveBanner } from './components/InactiveBanner';
 import { TopBar } from './components/TopBar';
 import { getLanguage, subscribeLanguage } from './i18n';
+import { AboutPage } from './pages/AboutPage';
 import { AccountPage } from './pages/AccountPage';
 import { BalancePage } from './pages/BalancePage';
 import { CompaniesPage } from './pages/CompaniesPage';
@@ -41,6 +42,7 @@ export function App() {
           <Route path="/subscriptions" element={<SubscriptionsPage />} />
           <Route path="/events" element={<EventsPage />} />
           <Route path="/moderation" element={<ModerationPage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
