@@ -13,7 +13,7 @@ export const about = {
   'about.how.4': 'Ran a separate security audit and closed the gaps.',
   'about.how.note': 'About two days, and half of that was research.',
   'about.try.title': 'Try it in three minutes',
-  'about.try.1': 'Log in as Danube Haulage, open Search > Cargo and pick a listing. Click the score to see what it is made of, then open the contact.',
+  'about.try.1': 'Log in as Danube Haulage, open Search > Cargo and pick a listing by Lowland Cargo (Danube has not opened its contact yet). Click the score to see what it is made of, then open the contact.',
   'about.try.2': 'Log in as Moravia Trans. Free contacts are used up and the balance is zero. Open a listing by Elbe Handels or Lowland Cargo and see how the page explains it. Most other listings are from companies it has already contacted, and those stay free.',
   'about.try.3': 'Log back in as Danube Haulage. Find a listing by Ghost Lines, marked with the red flag "Not recommended", and try to open its contact.',
   'about.note.title': 'Good to know',
