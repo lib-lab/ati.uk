@@ -1,4 +1,6 @@
 // All user-facing strings. Sentence case. Placeholders: {name}.
+import { about } from './about';
+
 export const en = {
   'app.homeHint': 'Freight board prototype: demo data, test payments and registry. Home: search',
 
@@ -9,6 +11,7 @@ export const en = {
   'nav.myListings': 'My listings',
   'nav.notifications': 'Notifications',
   'nav.events': 'Event log',
+  'nav.about': 'About',
   'nav.moderation': 'Moderation',
 
   'topbar.actingAs': 'Acting as',
@@ -895,6 +898,8 @@ export const en = {
   'lang.toEn': 'Switch the interface to English',
   'unit.t': 't',
   'unit.m3': 'm³',
+
+  ...about,
 } as const;
 
 export type MessageKey = keyof typeof en;

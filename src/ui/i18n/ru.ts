@@ -1,5 +1,6 @@
 // Russian interface texts. Same keys and placeholders as en.ts (checked by the type and by i18n.test.ts).
 // Numbers mostly stand after a colon or with an abbreviated unit, so no plural forms are needed.
+import { about } from './about';
 import type { MessageKey } from './en';
 
 export const ru: Record<MessageKey, string> = {
@@ -12,6 +13,7 @@ export const ru: Record<MessageKey, string> = {
   'nav.myListings': 'Мои объявления',
   'nav.notifications': 'Уведомления',
   'nav.events': 'Журнал событий',
+  'nav.about': 'О прототипе (EN)',
   'nav.moderation': 'Модерация',
 
   'topbar.actingAs': 'Действую как',
@@ -898,4 +900,7 @@ export const ru: Record<MessageKey, string> = {
   'lang.toEn': 'Переключить интерфейс на английский',
   'unit.t': 'т',
   'unit.m3': 'м³',
+
+  // The About page stays in English (see about.ts).
+  ...about,
 };
